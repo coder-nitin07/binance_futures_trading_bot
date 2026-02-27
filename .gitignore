@@ -1,0 +1,13 @@
+# environment variables
+.env
+
+# logs
+logs/
+
+# cahche
+__pycache__/
+*.pyc
+
+# virtual environment
+venv/
+.env/
